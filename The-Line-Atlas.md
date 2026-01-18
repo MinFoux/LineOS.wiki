@@ -1,5 +1,4 @@
-###**All about the basics and barbecue of Line.**
-BASICS
+**All about the basics and the barbecue of Line.**
 
 When you type into Line, you aren't actually typing into the Line directory. 
 The “Line” text interface you see is just a display, and it just shows you what is inside the Line directory. 
