@@ -1,4 +1,4 @@
-**###All about the basics and barbecue of Line.**
+###**All about the basics and barbecue of Line.**
 BASICS
 
 When you type into Line, you aren't actually typing into the Line directory. 
