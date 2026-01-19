@@ -1,21 +1,46 @@
-cls = Clears the terminal
+## Display & Terminal Control
 
-ral = Restores the terminal
+**cls**
+Clears all visible terminal output.
 
-knowall = Displays SCS and TOGS in the terminal
+**ral**
+Reprints the full Line history to the terminal.
 
-help = Diplays all commands for some reason
+**help**
+Lists all available commands.
 
-print18 = Debug command that counts to 18
+**knowall**
+Displays the contents of SCS and TOGS.
 
-w = Adds line to line
+---
 
-wd = Adds the line count to line
+## Line / Cursor State
 
-wdd = Adds the line count + the -i1 index for no reason
+**w**
+Outputs the current Line buffer position.
 
-pwd = Tells you what directory you currently are in
+**wd**
+Outputs the current Line index.
 
-nd = Creates a new directory
+**wdd**
+Outputs the adjusted Line index (index + internal offset).
 
-cd = Navigates to a directory
+---
+
+## Debug / Development
+
+**print18**
+Debug command that prints numbers 1 through 18.
+
+---
+
+## File System Navigation
+
+**pwd**
+Displays the current working directory.
+
+**cd**
+Changes the current directory.
+
+**nd**
+Creates a new directory.
