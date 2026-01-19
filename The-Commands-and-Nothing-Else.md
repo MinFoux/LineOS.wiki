@@ -1,57 +1,40 @@
 ## Display & Terminal Control
 
-**cls**
+**cls** - Clears all visible terminal output.
 
-Clears all visible terminal output.
 
-**ral**
+**ral** - Reprints the full Line history to the terminal.
 
-Reprints the full Line history to the terminal.
+**help** - Lists all available commands.
 
-**help**
+**knowall** - Displays the contents of SCS and TOGS.
 
-Lists all available commands.
-
-**knowall**
-
-Displays the contents of SCS and TOGS.
+**ls** - Displays the contents of the current directory.
 
 ---
 
 ## Line / Cursor State
 
-**w**
+**w** - Outputs the current Line buffer position.
 
-Outputs the current Line buffer position.
+**wd** - Outputs the current Line index.
 
-**wd**
-
-Outputs the current Line index.
-
-**wdd**
-
-Outputs the adjusted Line index (index + internal offset).
+**wdd** - Outputs the adjusted Line index (index + internal offset).
 
 ---
 
 ## Debug / Development
 
-**print18**
-
-Debug command that prints numbers 1 through 18.
+**print18** - Debug command that prints numbers 1 through 18.
 
 ---
 
 ## File System Navigation
 
-**pwd**
+**pwd** - Displays the current working directory.
 
-Displays the current working directory.
+**cd** - Changes the current directory.
 
-**cd**
+**nd** - Creates a new directory.
 
-Changes the current directory.
-
-**nd**
-
-Creates a new directory.
+**nf** - Creates a new file.
