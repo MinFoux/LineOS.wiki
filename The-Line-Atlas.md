@@ -70,6 +70,8 @@ If you want to run SCS for a second time after the initial start, delete the fol
 
 If you restart Line without disabling all four of these control sets, you will DELETE or CORRUPT ALL files and logs you have made!
 
+If you ever wondered _why_ you have the ability to turn off some of the settings that TOGS and SCS includes, it's probably because it was vital at some point of development. Think of SCS and TOGS as Line's system 32.
+
 
 ***
 
