@@ -86,3 +86,6 @@ Printing a .txt file is not Lime.
 Those are Line operations.
 
 Lime is strictly involved in the creation and execution of .lime scripts.
+
+<img width="207" height="109" alt="image" src="https://github.com/user-attachments/assets/eac12bbf-0ad3-4312-a1cd-ff0c05c9f258" />
+Extended uptime can decrease fps.
