@@ -72,6 +72,18 @@ If you restart Line without disabling all four of these control sets, you will D
 
 If you ever wondered _why_ you have the ability to turn off some of the settings that TOGS and SCS includes, it's probably because it was vital at some point of development. Think of SCS and TOGS as Line's system 32.
 
+Here is a list of every control in the control set and what they do:
+* Run_scs - If Line does not detect this command inside of SCS, it wont run all the commands inside of it.
+* Initialize_LDir - This works together with ResetCount to make the initial {Line} directory.
+* ResetCount - Resets the count of lines that have been made.
+* Del_All_Dirs - Deletes all directories when SCS is run.
+* Delete_all - Failsafe, just in case Del_All_Dirs doesnt do its job right.
+* AdvancedOn - Disabling/Removing this from SCS gives you extra privileges that you probably shouldn't have.
+* WelcMesg - Gives you a nice little welcome message when SCS is run.
+* cd1 - Sets the current directory to {Line}
+* WarnMesgs - Allows SCS to send you handy dandy warns when things are disabled. These messages can get repetitive, so deleting this gets rid of them.
+* InitTOGS - Initializes TOGS.
+* ClearLIMB - Clears Limb.
 
 ***
 
