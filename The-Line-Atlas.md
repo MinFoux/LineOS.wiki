@@ -15,7 +15,7 @@ The Line directory cannot have Files written into it the same way you can put fi
 * nd: Creates a new directory
 * nf: Creates a new File
 * help: Lists all commands
-* cls_deep: Clears the entire {Line} directory
+* cls -deep: Clears the entire {Line} directory
 * ls: Lists contents of current directory
 
 
