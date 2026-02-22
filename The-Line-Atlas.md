@@ -36,12 +36,9 @@ Nested directories look like this:
 File1
 File2
 > {Directory1}:{Directory2}
-> File1
-> _END:{Directory2}
+File1
+_END:{Directory2}
 _END:{Directory1}
-
-No, it doesnt make sense. It's just a bunch of barbeque sauce until I actually get working on it.
-When a program wants to reference/access a nested directory, it looks like: {Directory1}:{DirectoryToo}.
 
 ***
 
@@ -61,12 +58,13 @@ This is used for all kinds of configs and startup commands.
 Controls what happens on the startup, and several important tasks during runtime.
 The SCS only needs to be run once in normal use, but if you are a developer, you may need to run it more than once.
 
-If you want to run SCS for a second time after the initial start, delete the following control sets from the SCS directory:
+If you want to run SCS for a second time after the initial start, delete the following control sets from SCS:
 
 * Del_All_Dirs
-* Initialize_LDir
+* Initialize_LEnv
 * ResetCount
 * Delete_all
+* ClearLIMB
 
 If you restart Line without disabling all four of these control sets, you will DELETE or CORRUPT ALL files and logs you have made!
 
