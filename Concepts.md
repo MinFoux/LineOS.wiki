@@ -9,3 +9,23 @@ Tandems can run commands in a separate environment to the environment that the u
 
 Tandems are kept in a queue, the system is constantly iterating over the queue to see if there is a Tandem that wants to be run. 
 Every time a Tandem is run, it's loop count is decreased by 1. When it reaches 0, it is removed from the queue.
+
+
+# Development Version Naming Scheme #
+
+Template: 
+> vXX-0X
+
+I have 6 stages of development:
+
+01 = At least one new change/feature in two or more sections of the changelog.
+
+02 = 1 or more new changes/features in all areas of changelog.
+
+03 = 75% of planned features started.
+
+04 = All planned features started, but not finished.
+
+05 = All planned features almost complete if not already completed.
+
+06 = All planned features and other features fully developed.
