@@ -29,3 +29,9 @@ I have 6 stages of development:
 05 = All planned features almost complete if not already completed.
 
 06 = All planned features and other features fully developed.
+
+
+# Random stuff #
+
+If you are in AdvancedOn mode, you have the option to make the directory Un-Eraseable by adding “-ue” before your directory name. It should look like: “nd -ue -yourdirectoryname”
+
