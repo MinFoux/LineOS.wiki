@@ -35,3 +35,5 @@ I have 6 stages of development:
 
 If you are in AdvancedOn mode, you have the option to make the directory Un-Eraseable by adding “-ue” before your directory name. It should look like: “nd -ue -yourdirectoryname”
 
+Lime-powered text styling: the print command in line should be able to change the highlight color, text color, text size, text position, and more!
+
