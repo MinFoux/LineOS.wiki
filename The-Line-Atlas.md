@@ -3,8 +3,9 @@ _(Line v05 Edition)_
 
 
 When you type into Line, you aren't actually typing into the Line directory. 
-The “Line” text interface you see is just a display, and it just shows you what is inside the Line directory. 
-The Line directory cannot have Files written into it the same way you can put files into other directories that you make, in order for it to be able to cleanly display all commands, it simply cannot be the same type of directory others are. Same goes for the SCS and TOGS directories.
+Messages you send are stored inside of the Line Environment called “LineEnv”, and they are displayed by moving them into a display list called “LineDisplay”. You can clear the Line Display by typing cls, but you dont actually clear the Line environment itself, every message you have sent is still there.
+
+Here are some basic commands:
 
 * cls: Clears Line
 * knowall: Lists out all the contents of {Line}, CSC, and TOGS
