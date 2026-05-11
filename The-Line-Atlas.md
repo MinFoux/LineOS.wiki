@@ -1,5 +1,5 @@
 # **All about the basics and the barbecue of Line: THE LINE ATLAS** #
-_(Line v05 Edition)_
+_(Line v06 Edition)_
 
 
 When you type into Line, you aren't actually typing into the Line directory. 
