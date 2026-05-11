@@ -4,6 +4,7 @@ _(Line v06 Edition)_
 
 When you type into Line, you aren't actually typing into the Line directory. 
 Messages you send are stored inside of the Line Environment called “LineEnv”, and they are displayed by moving them into a display list called “LineDisplay”. You can clear the Line Display by typing cls, but you dont actually clear the Line environment itself, every message you have sent is still there.
+_To prevent confusion, if I put parentheses around the input to a command, know that they are just there to signify they are inputs, not that they are required to be there. However, when I use quotation marks, assume that they are required to be there._
 
 Here are some basic commands:
 
@@ -25,7 +26,7 @@ Here are some basic commands:
 
 ### DIRECTORIES
 
-To create a Directory, simply type “nd -yourdirectoryname”.
+To create a Directory, simply type “nd (name)”.
 
 
 How does Line handle directories?
