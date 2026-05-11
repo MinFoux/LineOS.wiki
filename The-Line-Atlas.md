@@ -29,13 +29,14 @@ To create a Directory, simply type “nd -yourdirectoryname”.
 
 
 How does Line handle directories?
-It has a list called “Directories” where every one you create is stored. It stores directories and files as paths:
+It has 6 parallel lists where it stores Paths, Sources (parents), Targets (children), Names, types, and contents. 
+Here are the paths that are created for directories and files:
 
 D:/Directory1
-D:/Directory1/File1.txt
-D:/Directory1/File2.txt
+D:/Directory1/File1 (.txt)
+D:/Directory1/File2 (.txt)
 D:/Directory1/Directory2
-D:/Directory1/Directory2/file1.txt
+D:/Directory1/Directory2/file1 (.txt)
 
 ***
 
@@ -43,7 +44,8 @@ D:/Directory1/Directory2/file1.txt
 SCS = System Control Set
 TOGS = Terminal Operations & Global Settings
 
-These directories are permanent and cannot be deleted. Changing or removing the files in these directories can take away several functionalities in Line. By editing these directories, you can alter the most essential actions that line does. So, don't touch it unless you know what you are doing.
+SCS and TOGS are lists of rules that act like directories in som ways.
+These directories are permanent and cannot be deleted. Changing or removing the files in these directories can take away several functionalities in Line. By editing these directories, you can alter the most essential actions that line has. So, don't touch it unless you know what you are doing.
 One of the cases you would need to access SCS is to delete the item "AdvancedOn" which essentially enters you into admin. This is a temporary feature and I will implement a more secure method to get administrator privileges once Line has the capability. 
 
 TOGS: Terminal Operations & Global Settings
@@ -53,9 +55,9 @@ Incorrect configuration may cause degraded usability or unexpected behavior.
 
 SCS: System Control Set
 This is used for all kinds of configurations and startup commands.
-SCS controls what happens on the startup, and a few important tasks during runtime.
-The SCS only needs to be run once in normal use, but if you are a developer, you may need to run it more than once.
-Think of SCS and TOGS as Line's system 32.
+SCS controls what happens on the startup, which decides the behavior of the system.
+The SCS only needs to be run once in normal use, but in some cases, you may need to run it more than once.
+Think of SCS and TOGS as Line's equivalent to “system32”.
 The purple text you see during startup is not actually SCS in real-time, it is essentially just a recap of what SCS did. I cant have the logs happen in real time since the directories and display are not fully configured in that time.
 
 If you want to run SCS for a second time after the initial start, delete the following control sets from SCS:
@@ -85,7 +87,7 @@ Here is a list of every control in the _System Control Set_ and what they do:
 * hideAll - Hides all scratch variable viewer windows on startup
 * SCS_Progress - Shows what SCS is doing during startup
 * Load_Packages - Creates a {packages} directory and fills it with Line's default packages.
-* Reset_Limb_Count - Resets the LIMB counter responsible for preventing two LIMBs with the same name, it is not crucial, but just an option.
+* Reset_Limb_Count - Resets the LIMB counter responsible for preventing two LIMBs with the same name, it is not crucial, just an option.
 * Load_Commands - Refreshes the registered commands.
 * ResetMsgCount - Resets the count of message files.
 * MkSysFolder - Makes a folder called "System" in D:/Main
@@ -107,9 +109,9 @@ Line Environments are _where_ your messages to the system are recorded and read.
 The default Environment is called "LineEnv", and it Inherits all commands and rules that the default system has.
 If you were to make your own Environment, you could change what commands the user is able to use inside of your Environment, and what rules the environment follows.
 
-Environments are made using the "nenv" command, and they cannot be surrounded in curly brackets like directories are required to be.
+Environments are made using the "nenv" command.
 
-You interact with environments by using the "env" command. You can enter the environment by using "env -ent", and leave by either using "env -ext" or the Environment's custom leave command.
+You interact with environments by using the "env" command. You can enter the environment by using "env ent", and leave by either using "env ext" or the Environment's custom leave command.
 
 Environments have **2** crucial files that determine how they act: cmd.tbl, and env.cfg.
-The command table cmd.tbl is responsible for telling the system what commands exist inside of the environment, whether they exist in the main system or not.
+The command table (cmd.tbl) is responsible for telling the system what commands exist inside of the environment, whether they exist in the main system or not. And the env config 
