@@ -103,15 +103,25 @@ Here is a list of every control in the _System Control Set_ and what they do:
 TOGS options:
 
 Any option that starts with "Filetype:" - A register for filetypes that the user is allowed to use. The system itself is not bound to these limitations
+
 LinePrefix - Inserts certain symbols at the start of system and user messages.
+
 renderPTE++ - Displays the current environment through the text renderer "PTE++" made by -REX-.
+
 CleanLS - Uses an alternate version of the ls command to make it visually pleasing. (Deprecated)
+
 readCmd2 - Uses an updated version of the command interpreter.
+
 Wrapfactoring2 - Counts the width of text using the average width instead of the maximum width before it is rendered.
+
 TorchWrapping - Calculates the width of text during rendering, and accounting for it after.
+
 Max_Command_Length.cset - An optional way to make the entire system obey a fixed textbox length that cannot be overidden.
+
 DrawLogos - Draws a logo representing the current focused directory.
+
 DrawBG - Draws over the last frame instead of erasing the screen.
+
 msgColors - Gives messages that have certain symbols or have certain prefixes their own color.
 
 ***
