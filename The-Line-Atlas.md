@@ -34,9 +34,13 @@ It has 6 parallel lists where it stores Paths, Sources (parents), Targets (child
 Here are the paths that are created for directories and files:
 
 D:/Directory1
+
 D:/Directory1/File1 (.txt)
+
 D:/Directory1/File2 (.txt)
+
 D:/Directory1/Directory2
+
 D:/Directory1/Directory2/file1 (.txt)
 
 ***
