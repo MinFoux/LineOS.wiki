@@ -49,9 +49,17 @@ D:/Directory1/Directory2/file1 (.txt)
 SCS = System Control Set
 TOGS = Terminal Operations & Global Settings
 
-SCS and TOGS are lists of rules that act like directories in som ways.
+SCS and TOGS are lists of rules that act like directories in some ways.
 These directories are permanent and cannot be deleted. Changing or removing the files in these directories can take away several functionalities in Line. By editing these directories, you can alter the most essential actions that line has. So, don't touch it unless you know what you are doing.
 One of the cases you would need to access SCS is to delete the item "AdvancedOn" which essentially enters you into admin. This is a temporary feature and I will implement a more secure method to get administrator privileges once Line has the capability. 
+
+To edit TOGS or SCS, use the DEV command. 
+
+Syntax:
+
+| DEV TOGS Disable "readCmd2"
+
+| DEV SCS Enable "Delete_All" 
 
 TOGS: Terminal Operations & Global Settings
 Controls global terminal behavior, input/output handling, and runtime interaction rules.
@@ -102,27 +110,17 @@ Here is a list of every control in the _System Control Set_ and what they do:
 
 TOGS options:
 
-Any option that starts with "Filetype:" - A register for filetypes that the user is allowed to use. The system itself is not bound to these limitations
-
-LinePrefix - Inserts certain symbols at the start of system and user messages.
-
-renderPTE++ - Displays the current environment through the text renderer "PTE++" made by -REX-.
-
-CleanLS - Uses an alternate version of the ls command to make it visually pleasing. (Deprecated)
-
-readCmd2 - Uses an updated version of the command interpreter.
-
-Wrapfactoring2 - Counts the width of text using the average width instead of the maximum width before it is rendered.
-
-TorchWrapping - Calculates the width of text during rendering, and accounting for it after.
-
-Max_Command_Length.cset - An optional way to make the entire system obey a fixed textbox length that cannot be overidden.
-
-DrawLogos - Draws a logo representing the current focused directory.
-
-DrawBG - Draws over the last frame instead of erasing the screen.
-
-msgColors - Gives messages that have certain symbols or have certain prefixes their own color.
+* Any option that starts with "Filetype:" - A register for filetypes that the user is allowed to use. The system itself is not bound to these limitations
+* LinePrefix - Inserts certain symbols at the start of system and user messages.
+* renderPTE++ - Displays the current environment through the text renderer "PTE++" made by -REX-.
+* CleanLS - Uses an alternate version of the ls command to make it visually pleasing. (Deprecated)
+* readCmd2 - Uses an updated version of the command interpreter.
+* Wrapfactoring2 - Counts the width of text using the average width instead of the maximum width before it is rendered.
+* TorchWrapping - Calculates the width of text during rendering, and accounting for it after.
+* Max_Command_Length.cset - An optional way to make the entire system obey a fixed textbox length that cannot be overidden.
+* DrawLogos - Draws a logo representing the current focused directory.
+* DrawBG - Draws over the last frame instead of erasing the screen.
+* msgColors - Gives messages that have certain symbols or have certain prefixes their own color.
 
 ***
 
