@@ -13,19 +13,8 @@
 
 ---
 
-## Line / Cursor State
-
-**w** - Outputs the current Line buffer position.
-
-**wd** - Outputs the current Line index.
-
-**wdd** - Outputs the adjusted Line index (index + internal offset).
-
----
-
 ## Debug / Development
 
-**print18** - Debug command that prints numbers 1 through 18.
 
 ---
 
