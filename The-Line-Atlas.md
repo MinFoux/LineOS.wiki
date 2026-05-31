@@ -47,6 +47,44 @@ This is how you would change the background color to pink:
 
 > fe rep syscolor FFB6C1
 
+It is important to note that hex codes are only supported in versions v6+, and changing the resolution is only available in versions v7+.
+
+
+***
+
+
+### Functions
+
+Functions are scripts that are used in the internals of the system. These range from variable management to sending text to the terminal to be rendered.
+For instance, using a function instead of the command for making a file can have some benefits, such as bypassing certain checks that can cause errors, or placing files in environments. But for the majority of cases, using the command is safer, and can prevent corrupted files from being made.
+
+Here is how you would normally make a file:
+
+> nf file1 txt "Contents in quotes"
+
+Here is how you would do it using functions:
+
+> Func MkFile file1 txt "Contents in quotes" D:/Main/User/Home
+
+Every function currently in version 7, with parentheses to show arguments:
+
+* tap (path.variable)
+* varAct (varName) (method) (change)
+* varMake (name) (contents)
+* split (item) (max) (splitBy) (Mode)
+* add (Message) (environment)
+* send (Message)
+* clean (item) (target)
+* command (Args) (first arg) (special)
+* compileDirectory (directory) (mode)
+* copy (file) (destination)
+* countSplit (item) (at)
+> countsplit counts the occurrences of a certain character inside of a given item.
+* pickinput
+* read () ()
+* scs (input)
+* append (contents) (file)
+
 ***
 
 
@@ -55,9 +93,8 @@ This is how you would change the background color to pink:
 To create a Directory, simply type “nd (name)”.
 
 
-How does Line handle directories?
-It has 6 parallel lists where it stores Paths, Sources (parents), Targets (children), Names, types, and contents. 
-Here are the paths that are created for directories and files:
+Line has 6 parallel lists where it stores Paths, Sources (parents), Targets (children), Names, types, and contents. 
+Here are examples for the paths that are created for directories and files:
 
 D:/Directory1
 
@@ -68,6 +105,15 @@ D:/Directory1/File2 (.txt)
 D:/Directory1/Directory2
 
 D:/Directory1/Directory2/file1 (.txt)
+
+
+Filetypes are not directly in the paths.
+
+The three folders created in Main are:
+
+* Line
+* User
+* System
 
 ***
 
@@ -113,26 +159,27 @@ If you ever wondered _why_ you have the ability to turn off some of the settings
 
 Here is a list of every control in the _System Control Set_ and what they do:
 * Run_scs - If Line does not detect this command inside of SCS, it wont run all the commands inside of it.
-* Initialize_LDir - This works together with ResetCount to make the initial {Line} directory.
+* Initialize_LDir - This works together with ResetCount to make the initial Line directory and environment.
 * ResetCount - Resets the count of lines that have been made.
 * Del_All_Dirs - Deletes all directories when SCS is run.
 * Delete_all - Failsafe, just in case Del_All_Dirs doesnt do its job right.
 * AdvancedOn - Disabling/Removing this from SCS gives you extra privileges that you probably shouldn't have.
 * WelcMesg - Gives you a nice little welcome message when SCS is run.
-* cd1 - Sets the current directory to {Line}
+* cd1 - Sets many default storage settings and creates many default directories.
 * WarnMesgs - Allows SCS to send you handy dandy warns when things are disabled. These messages can get repetitive, so deleting this gets rid of them.
 * InitTOGS - Initializes TOGS.
 * ClearLIMB - Clears Limb.
 * hideAll - Hides all scratch variable viewer windows on startup
 * SCS_Progress - Shows what SCS is doing during startup
-* Load_Packages - Creates a {packages} directory and fills it with Line's default packages.
-* Reset_Limb_Count - Resets the LIMB counter responsible for preventing two LIMBs with the same name, it is not crucial, just an option.
+* Load_Packages - Creates a LinePackages directory in the system folder and fills it with Line's default packages.
+* Reset_Limb_Count - Resets the LIMB counter responsible for preventing two LIMBs with the same name.
 * Load_Commands - Refreshes the registered commands.
 * ResetMsgCount - Resets the count of message files.
 * MkSysFolder - Makes a folder called "System" in D:/Main
 * KillTandems - Deletes the Tandem queue.
 * EraseStorage - Deletes all items in the [STORAGE] list.
 * Version.cset - A .cset file dedicated to keeping track of the current version.
+* OldNewLine - Old feature that received input through scratch's question box.
 
 TOGS options:
 
