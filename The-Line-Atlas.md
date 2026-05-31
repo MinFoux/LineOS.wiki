@@ -20,6 +20,24 @@ Here are some basic commands:
 * help: Lists all commands
 * ls: Lists contents of current directory
 
+***
+
+
+### Changing Configs
+
+To change the **resolution**, do the following:
+> fe rep D:/Main/System/Config/sysresolution 1920x1080
+Replace the resolution with anything you want, then:
+> func tap resolution
+This will push the changes you made to the file into the system, and then the resolution will change accordingly.
+You may need to send a few messages or clear the screen in order for all blank space to be filled.
+
+You can change whatever you want to inside the config folder. To get there quickly, use jump.
+> jump cfg
+Use the ls command to see all the config files, and cat to see their contents.
+You can easily change their contents by using the fe command.
+This is how you would change the background color to pink:
+> fe rep syscolor FFB6C1
 
 ***
 
