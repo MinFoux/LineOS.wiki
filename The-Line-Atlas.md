@@ -86,6 +86,8 @@ Replace the resolution with anything you want, then:
 
 This will push the changes you made to the file into the system, and then the resolution will change accordingly.
 You may need to send a few messages or clear the screen in order for all blank space to be filled.
+Line will accept any resolution, but not all may be readable.
+
 
 
 You can change whatever you want to inside the config folder. To get there quickly, use jump.
