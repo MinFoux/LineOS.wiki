@@ -1,10 +1,12 @@
 # **All about the basics and the barbecue of Line: THE LINE ATLAS** #
-_(Line v06 Edition)_
+_(Line v07 Edition)_
 
 
-When you type into Line, you aren't actually typing into the Line directory. 
-Messages you send are stored inside of the Line Environment called “LineEnv”, and they are displayed by moving them into a display list called “LineDisplay”. You can clear the Line Display by typing cls, but you dont actually clear the Line environment itself, every message you have sent is still there.
-_To prevent confusion, if I put parentheses around the input to a command, know that they are just there to signify they are inputs, not that they are required to be there. However, when I use quotation marks, assume that they are required to be there._
+When you press enter in line, your message is stored inside a thread file, and then read by the command interpreter.
+You see the message on the screen because the message is also sent to the LineDisplay list. 
+You can clear the Line Display by typing cls, but you don't actually clear the Line environment or thread itself, every message you have sent is still there.
+
+_To prevent confusion, if I put parentheses around the input to a command, know that they are just there to signify they are inputs, not that parentheses are required to be there. However, when I use quotation marks, assume that they are required to be there._
 
 Here are some basic commands:
 
@@ -20,18 +22,67 @@ Here are some basic commands:
 * help: Lists all commands
 * ls: Lists contents of current directory
 
+### First Steps
+
+Use **pwd** to see your current directory.
+
+Use **ls** to see the contents of that directory.
+
+Use **cd** to move into another directory.
+
+Use **pfd** to see the contents of the currently focused directory.
+
 ***
 
+### Command Syntax
 
-### Changing Configs
+Commands are space-separated.
+
+Examples:
+
+    cd Folder1
+
+    env ent
+
+    func tap resolution
+
+Arguments containing spaces must be enclosed in quotation marks.
+
+***
+
+### Files
+
+    nf (name) (type) (contents)
+
+Creates a file.
+
+    cat (file)
+
+Prints the contents of a file.
+
+    fe rep (file) (contents)
+
+Replaces a file's contents.
+
+    fe app (file) (contents)
+
+Appends contents to a file.
+
+    del (file)
+
+Deletes a file.
+
+***
+
+### Changing Settings
 
 To change the **resolution**, do the following:
 
-> fe rep D:/Main/System/Config/sysresolution 1920x1080
+    fe rep D:/Main/System/Config/sysresolution 1920x1080
 
 Replace the resolution with anything you want, then:
 
-> func tap resolution
+    func tap resolution
 
 This will push the changes you made to the file into the system, and then the resolution will change accordingly.
 You may need to send a few messages or clear the screen in order for all blank space to be filled.
@@ -39,13 +90,13 @@ You may need to send a few messages or clear the screen in order for all blank s
 
 You can change whatever you want to inside the config folder. To get there quickly, use jump.
 
-> jump cfg
+    jump cfg
 
 Use the ls command to see all the config files, and cat to see their contents.
 You can easily change their contents by using the fe command.
 This is how you would change the background color to pink:
 
-> fe rep syscolor FFB6C1
+    fe rep syscolor FFB6C1
 
 It is important to note that hex codes are only supported in versions v6+, and changing the resolution is only available in versions v7+.
 
@@ -60,11 +111,11 @@ For instance, using a function instead of the command for making a file can have
 
 Here is how you would normally make a file:
 
-> nf file1 txt "Contents in quotes"
+    nf file1 txt "Contents in quotes"
 
 Here is how you would do it using functions:
 
-> Func MkFile file1 txt "Contents in quotes" D:/Main/User/Home
+    Func MkFile file1 txt "Contents in quotes" D:/Main/User/Home
 
 Every function currently in version 7, with parentheses to show arguments:
 
@@ -114,6 +165,30 @@ The three folders created in Main are:
 * Line
 * User
 * System
+
+Use **cd ..** to enter the source of the current directory.
+
+***
+
+### Paths
+
+Paths identify files and directories.
+
+Examples:
+
+D:/Main
+
+D:/Main/System
+
+D:/Main/System/Config
+
+D:/Main/System/Config/sysresolution
+
+Absolute paths begin with D:/.
+
+Many commands accept either:
+- an absolute path
+- a name in the current directory
 
 ***
 
@@ -203,7 +278,7 @@ TOGS options:
 
 ***
 
-# Environments #
+### Environments 
 
 Line Environments are _where_ your messages to the system are recorded and read.
 The default Environment is called "LineEnv", and it Inherits all commands and rules that the default system has.
@@ -214,4 +289,55 @@ Environments are made using the "nenv" command.
 You interact with environments by using the "env" command. You can enter the environment by using "env ent", and leave by either using "env ext" or the Environment's custom leave command.
 
 Environments have **2** crucial files that determine how they act: cmd.tbl, and env.cfg.
-The command table (cmd.tbl) is responsible for telling the system what commands exist inside of the environment, whether they exist in the main system or not. And the env config 
+The command table (cmd.tbl) is responsible for telling the system what commands exist inside of the environment, whether they exist in the main system or not. 
+The Env config serves as the pointer to what scripts certain custom commands run, and what commands are aliased.
+
+***
+
+### Administrator Privileges
+
+Line contains an advanced mode used for development.
+
+The current method of entering advanced mode is by disabling the SCS entry:
+
+AdvancedOn
+
+This method is temporary and may change or be removed in future versions
+
+***
+
+### The Tree
+
+D:/Main
+
+├─ Line
+
+    ├─ LineEnv
+
+    ├─ env.cfg
+
+    └─ cmd.tbl
+
+├─ User
+
+    └─ Home
+
+└─ System
+
+    ├─ Config
+
+    ├─ ManPages
+
+    └─ LinePackages
+
+***
+
+### Major Versions
+v07 - Config system and runtime settings
+v06 - Paths x6 migration
+v05 - Environment system
+v04 - Internal Architecture system
+v03 - Various system level commands
+v02 - Foundation for crucial commands and User Interface
+v01 - New command interpreter
+v00 - Bare bones functionality and command interpreter
