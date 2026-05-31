@@ -333,11 +333,19 @@ D:/Main
 ***
 
 ### Major Versions
+
 v07 - Config system and runtime settings
+
 v06 - Paths x6 migration
+
 v05 - Environment system
+
 v04 - Internal Architecture system
+
 v03 - Various system level commands
+
 v02 - Foundation for crucial commands and User Interface
+
 v01 - New command interpreter
+
 v00 - Bare bones functionality and command interpreter
