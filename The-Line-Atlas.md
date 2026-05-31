@@ -234,7 +234,8 @@ If you ever wondered _why_ you have the ability to turn off some of the settings
 
 Here is a list of every control in the _System Control Set_ and what they do:
 * Run_scs - If Line does not detect this command inside of SCS, it wont run all the commands inside of it.
-* Initialize_LDir - This works together with ResetCount to make the initial Line directory and environment.
+* Initialize_LDir - This works together with ResetCount to make the initial Line directory and environment. Disabled since v06.
+* Initialize_LDefaults - Creates D: directory and all other system directories.
 * ResetCount - Resets the count of lines that have been made.
 * Del_All_Dirs - Deletes all directories when SCS is run.
 * Delete_all - Failsafe, just in case Del_All_Dirs doesnt do its job right.
@@ -252,9 +253,11 @@ Here is a list of every control in the _System Control Set_ and what they do:
 * ResetMsgCount - Resets the count of message files.
 * MkSysFolder - Makes a folder called "System" in D:/Main
 * KillTandems - Deletes the Tandem queue.
-* EraseStorage - Deletes all items in the [STORAGE] list.
+* EraseStorage - Deletes all items in every lane of the storage.
 * Version.cset - A .cset file dedicated to keeping track of the current version.
 * OldNewLine - Old feature that received input through scratch's question box.
+* MkUserFolder - Creates User and Home folders.
+* mkSysVars - Makes all variables crucial to system functionality.
 
 TOGS options:
 
@@ -269,12 +272,13 @@ TOGS options:
 * DrawLogos - Draws a logo representing the current focused directory.
 * DrawBG - Draws over the last frame instead of erasing the screen.
 * msgColors - Gives messages that have certain symbols or have certain prefixes their own color.
+* NoEnv - If enabled, attempts to run Line without using any environment.
 
 ***
 
 ### CITRUS / Lime
 
-[Work in progress, project halted :c]
+[Work in progress, project halted]
 
 ***
 
