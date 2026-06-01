@@ -102,6 +102,18 @@ This is how you would change the background color to pink:
 
 It is important to note that hex codes are only supported in versions v6+, and changing the resolution is only available in versions v7+.
 
+Config files:
+
+* sysColor
+> Hex code
+* sysFont
+> parabolic, curvature, geometric, angular, rexrevamped
+* sysFontSize
+> 9 by default
+* sysresolution
+> 480x360 by default
+* sysCursor
+> Pipe symbol by default
 
 ***
 
