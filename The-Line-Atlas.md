@@ -113,7 +113,7 @@ Config files:
 * sysresolution
 > 480x360 by default
 * sysCursor
-> Pipe symbol by default
+> Pipe symbol by default (_Matches to the "currentCursor" variable, so to update it, you need to do "func tap syscursor.currentCursor"_)
 
 ***
 
@@ -218,9 +218,9 @@ To edit TOGS or SCS, use the DEV command.
 
 Syntax:
 
-| DEV TOGS Disable "readCmd2"
+    DEV TOGS Disable "readCmd2"
 
-| DEV SCS Enable "Delete_All" 
+    DEV SCS Enable "Delete_All" 
 
 TOGS: Terminal Operations & Global Settings
 Controls global terminal behavior, input/output handling, and runtime interaction rules.
@@ -256,6 +256,7 @@ Here is a list of every control in the _System Control Set_ and what they do:
 * AdvancedOn - Disabling/Removing this from SCS gives you extra privileges that you probably shouldn't have.
 * WelcMesg - Gives you a nice little welcome message when SCS is run.
 * cd1 - Sets many default storage settings and creates many default directories.
+* threadedEnvironments - Creates environments upon the _threads_ system.
 * WarnMesgs - Allows SCS to send you handy dandy warns when things are disabled. These messages can get repetitive, so deleting this gets rid of them.
 * InitTOGS - Initializes TOGS.
 * ClearLIMB - Clears Limb.
@@ -367,3 +368,49 @@ v02 - Foundation for crucial commands and User Interface
 v01 - New command interpreter
 
 v00 - Bare bones functionality and command interpreter
+
+
+***
+
+### All commands:
+
+* jump (name)
+* cls 
+* knowall
+* pwd
+* ral (range)
+* cd (directory)
+* nd (dirname) (location)
+* help
+* ls (dirname)
+* testDir
+* dev (scs/togs) (disable/enable) (set)
+* nf (name) (type) (contents)
+* cat (file)
+* uptime
+* status
+* rep
+* repeat 
+* del (item)
+* delete (item)
+* print (file)
+* echo (input)
+* lde (type)
+> lde accepts "name", "path", or "type" as an input.
+* man (cmd)
+* manual (cmd)
+* tick (cset)
+* exe (file)
+* execute (file)
+* mv (item) (location)
+* copy (item) (location)
+* env (mode) [args]
+* version
+* pkg (pkgName)
+* nenv (name) (location)
+* env (method) [args]
+* pwe
+* pfd
+* fd (dirname)
+* func (function) [args]
+* fe (filename) (method) (change)
