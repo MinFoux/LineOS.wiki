@@ -8,6 +8,10 @@ You can clear the Line Display by typing cls, but you don't actually clear the L
 
 _To prevent confusion, if I put parentheses around the input to a command, know that they are just there to signify they are inputs, not that parentheses are required to be there. However, when I use quotation marks, assume that they are required to be there._
 
+**If you want to restart Line without erasing all storage, hold the minus key while restarting.**
+
+**If you want to completely reset your instance, hold the equals and minus key while restarting.**
+
 Here are some basic commands:
 
 * cls: Clears The Environment display.
@@ -212,8 +216,6 @@ TOGS = Terminal Operations & Global Settings
 
 SCS and TOGS are lists of rules that act like directories in some ways.
 These directories are permanent and cannot be deleted. Changing or removing the files in these directories can take away several functionalities in Line. By editing these directories, you can alter the most essential actions that line has. So, don't touch it unless you know what you are doing.
-One of the cases you would need to access SCS is to delete the item "AdvancedOn" which essentially enters you into admin. This is a temporary feature and I will implement a more secure method to get administrator privileges once Line has the capability. 
-
 To edit TOGS or SCS, use the DEV command. 
 
 Syntax:
@@ -234,16 +236,6 @@ The SCS only needs to be run once in normal use, but in some cases, you may need
 Think of SCS and TOGS as Line's equivalent to “system32”.
 The purple text you see during startup is not actually SCS in real-time, it is essentially just a recap of what SCS did. I cant have the logs happen in real time since the directories and display are not fully configured in that time.
 
-If you want to run SCS for a second time after the initial start, delete the following control sets from SCS:
-
-* Del_All_Dirs
-* Initialize_LEnv
-* ResetCount
-* Delete_all
-* ClearLIMB
-
-If you restart Line without disabling all four of these control sets, you will DELETE or CORRUPT ALL files and logs you have made!
-
 If you ever wondered _why_ you have the ability to turn off some of the settings that TOGS and SCS includes, it's probably because it was vital at some point of development, Or it's because I wanted to add another fun way to totally mess up line.
 
 Here is a list of every control in the _System Control Set_ and what they do:
@@ -253,7 +245,7 @@ Here is a list of every control in the _System Control Set_ and what they do:
 * ResetCount - Resets the count of lines that have been made.
 * Del_All_Dirs - Deletes all directories when SCS is run.
 * Delete_all - Failsafe, just in case Del_All_Dirs doesnt do its job right.
-* AdvancedOn - Disabling/Removing this from SCS gives you extra privileges that you probably shouldn't have.
+* AdvancedOn - Disabling/Removing this from SCS gives you elevated privileges for interacting with the system.
 * WelcMesg - Gives you a nice little welcome message when SCS is run.
 * cd1 - Sets many default storage settings and creates many default directories.
 * threadedEnvironments - Creates environments upon the _threads_ system.
