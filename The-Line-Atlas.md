@@ -285,7 +285,13 @@ TOGS options:
 
 ### CITRUS / Lime
 
-[Work in progress, project halted]
+Lime is the scripting language in Line, fully implemented in v08.
+
+Sample command that makes a Lime script:
+
+nf script1 lime "<tag>nd dir1<tag>cd dir1<tag>nf text txt \"These are the contents!\""
+
+The "<>" can have anything in it, and when the system reads the initial tag, it will look for that tag throughout the rest of the script, performing everything between each tag as a separate command.
 
 ***
 
